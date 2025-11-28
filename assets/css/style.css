@@ -1,0 +1,64 @@
+/* Positionnement essentiel de la page d'accueil */
+        #first_page {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 9999;
+            opacity: 1; 
+            transition: opacity 0.7s ease-out; /* Pour la disparition au clic */
+        }
+        .page-hidden {
+            opacity: 0 !important;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        /* Définition des couleurs personnalisées du thème */
+        .text-rose { color: #FF69B4; } 
+        .bg-rose-light { background-color: #ffe8f2; } 
+        .text-blue-sky { color: #87CEEB; } 
+        .bg-blue-sky-light { background-color: #e0f7fa; } 
+        .btn-theme-primary { 
+            background-color: #87CEEB; 
+            border-color: #87CEEB;
+            color: white; /* Texte du bouton en blanc */
+            padding: 12px 30px; /* Taille du bouton */
+            border-radius: 30px; /* Bords arrondis */
+            font-size: 1.2rem;
+        }
+        .btn-theme-primary:hover {
+            background-color: #7AC3E6; 
+            border-color: #7AC3E6;
+        }
+
+        /* Styles spécifiques pour la superposition des images */
+        .image-stack {
+            position: relative; 
+            width: 350px; /* Espace nécessaire pour les images décalées */
+            height: 350px; 
+            margin: auto; 
+        }
+
+        .image-stack img {
+            position: absolute; 
+            width: 250px; 
+            height: auto;
+            border: 5px solid white; 
+            border-radius: 15px; 
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); 
+        }
+
+        /* Positions et z-index pour la superposition */
+        /* La femme enceinte est derrière (z-index: 1) et décalée */
+        .image-pregnant {
+            top: 50px; 
+            left: 0;
+            z-index: 1; 
+        }
+
+        /* Le docteur est devant (z-index: 2) et décalé pour le chevauchement */
+        .image-doctor {
+            top: 0; 
+            right: 0; 
+            z-index: 2; 
+        }
